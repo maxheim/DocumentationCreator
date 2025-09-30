@@ -1,0 +1,7 @@
+﻿services:
+  documentationcreator:
+    image: documentationcreator
+    build:
+      context: .
+      dockerfile: DocumentationCreator/Dockerfile
+
